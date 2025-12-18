@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elnshar Trading Blog - Comprehensive Q&A about trading, technical analysis, and financial markets">
+    <meta name="keywords" content="trading blog, forex questions, trading education, Elnshar Trading, FAQ">
+    <meta name="author" content="Elnshar Trading - Powered by AAA Hub">
+    
+    <title>Blog - Elnshar Trading</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .faq-item {
+            background-color: var(--light-gray);
+            border-radius: var(--radius-lg);
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .faq-item:hover {
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--light-gray);
+            transition: all var(--transition-fast);
+            font-weight: 600;
+            color: var(--dark-black);
+        }
+        
+        .faq-question:hover {
+            background-color: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .faq-question.active {
+            background-color: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .faq-question i {
+            transition: transform var(--transition-fast);
+            font-size: 1.2rem;
+        }
+        
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            color: var(--medium-gray);
+            line-height: 1.8;
+            background-color: var(--white);
+        }
+        
+        .faq-answer p {
+            padding: 1rem 0;
+        }
+    </style>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index-en.html" class="navbar-logo">
+                <img src="logo.png" alt="Elnshar Trading Logo">
+            </a>
+            
+            <ul class="navbar-menu">
+                <li><a href="index-en.html">Home</a></li>
+                <li><a href="about-en.html">About Us</a></li>
+                <li><a href="courses-en.html">Courses</a></li>
+                <li><a href="blog-en.html" class="active">Blog</a></li>
+                <li><a href="contact-en.html">Contact</a></li>
+            </ul>
+            
+            <div class="navbar-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" aria-label="Change language">AR</button>
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" style="height: 60vh;">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-trading.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1>Educational Blog</h1>
+            <p>Comprehensive Q&A in the world of trading and technical analysis</p>
+        </div>
+    </section>
+
+    <!-- ========== BLOG INTRO SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions in Trading</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: var(--medium-gray); font-size: 1.1rem;">
+                In this section, we answer over 35 common questions in trading and technical analysis. 
+                Click on any question to read the detailed answer.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section class="about-section" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto;">
+                
+                <!-- Question 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is trading in financial markets?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Trading is the process of buying and selling financial instruments such as currencies, stocks, commodities, and cryptocurrencies with the goal of profiting from price differences [web:17]. 
+                            Trading occurs in various markets such as Forex, stock exchanges, and futures markets. Success in trading depends on correct analysis, 
+                            risk management, and psychological discipline.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What's the difference between trading and investing?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Trading focuses on profiting from short-term and medium-term price movements, while investing aims to build wealth over the long term. 
+                            Traders open and close positions frequently (daily or weekly), while investors hold assets for years [web:20]. 
+                            Trading requires daily market monitoring, while investing needs deep fundamental analysis and choosing strong companies or assets.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> How do I start learning to trade?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            For a proper start in trading, follow these steps: First, learn the basics through trusted educational courses (like our free course). 
+                            Second, open a demo account and practice trading without financial risk [web:20]. Third, learn technical and fundamental analysis. 
+                            Fourth, develop a clear trading strategy and test it. Finally, start with a real account with small capital and apply what you've learned with discipline.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is the Forex market?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Forex (Foreign Exchange) is the global currency exchange market, and it's the largest financial market in the world with daily trading volume exceeding $6 trillion [web:17]. 
+                            In this market, currency pairs such as EUR/USD or GBP/USD are traded. The market is open 24 hours a day, 5 days a week, 
+                            providing great flexibility for traders. You can profit from both rising and falling currency prices.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is technical analysis?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Technical analysis is the study of historical price movements and charts to predict future market movement [web:18]. 
+                            It's based on the idea that "history repeats itself" and price patterns recur. Traders use tools like candlesticks, 
+                            technical indicators (RSI, MACD, Moving Averages), support and resistance lines, and price patterns to make trading decisions [web:18].
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is fundamental analysis?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Fundamental analysis focuses on studying economic and political factors that affect asset prices. This includes: 
+                            economic news (such as interest rates, unemployment, inflation), political decisions, company financial reports, 
+                            and geopolitical events. Long-term investors rely on fundamental analysis to choose strong assets [web:18].
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is leverage in trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Leverage is a tool that allows you to trade with an amount larger than the capital available in your account. For example, 
+                            1:100 leverage means that with $100 you can control a position worth $10,000 [web:20]. Leverage increases potential profits, 
+                            but also increases losses. Using it requires strict risk management. Beginners are advised to use low leverage (1:10 or 1:20).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is risk management in trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Risk management is the most important element for success in trading. It includes: determining appropriate position size (don't risk more than 1-2% of capital in one trade), 
+                            using Stop Loss orders to protect capital, diversifying trades, not trading with emotions, and adhering to a clear trading plan [web:19]. 
+                            A successful trader protects their capital first before thinking about profits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are Stop Loss and Take Profit orders?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Stop Loss is an order to automatically close a trade when the price reaches a specified loss level, to protect capital from large losses [web:19]. 
+                            Take Profit is an order to automatically close a trade when a certain profit is achieved. Using these two orders is essential for every professional trader, 
+                            as they remove emotion from exit decisions and protect the account from sudden volatility.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are Japanese candlesticks?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Japanese candlesticks are a method of displaying price movement on a chart. Each candle represents a time period (minute, hour, day) 
+                            and shows four prices: open, close, high, and low [web:21]. A green (or white) candle means the price closed higher than the open (bullish), 
+                            and a red (or black) candle means the price closed lower than the open (bearish). There are important candle patterns like Doji, Hammer, and Engulfing.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are support and resistance?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Support is a price level where the price tends to bounce upward, where demand is strong. 
+                            Resistance is a price level where the price tends to bounce downward, where supply is strong [web:21]. 
+                            These levels form based on price history. Breaking a support level means a potential continuation of the downtrend, 
+                            and breaking a resistance level means a potential continuation of the uptrend.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is a trend in trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            A trend is the general movement of the market in a certain direction [web:17]. There are three types: uptrend where price makes higher highs and higher lows, 
+                            downtrend where price makes lower highs and lower lows, and sideways (range) where price moves within a defined range. 
+                            The golden rule: "The trend is your friend" - trading with the trend is safer than trying to predict reversals.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are technical indicators?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Technical indicators are mathematical calculations based on price and volume data, helping to analyze the market [web:18]. The most popular include: 
+                            Moving Averages for identifying trends, Relative Strength Index (RSI) for measuring overbought/oversold conditions, 
+                            MACD for measuring momentum, and Bollinger Bands for measuring volatility. Indicators are a supporting tool, not a final decision maker - they should be combined with price analysis.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is Smart Money Concepts (SMC)?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            SMC is a modern analytical approach focused on understanding the movements of large institutions (banks and hedge funds) in the market. 
+                            It relies on concepts such as: Order Blocks (areas of large order accumulation), Fair Value Gaps (price gaps), 
+                            Liquidity Zones (liquidity areas), and Break of Structure (structure breaks). This approach helps understand where "smart money" enters the market.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is Inner Circle Trader (ICT)?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            ICT is an advanced trading methodology developed by Michael J. Huddleston, focusing on understanding how market makers and large institutions work. 
+                            It includes concepts like: Optimal Trade Entry (optimal entry points), Institutional Order Flow (institutional order flow), 
+                            Market Maker Models, and Kill Zones (high activity times). ICT requires deep study and long practice.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 16 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is the Wyckoff method?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            The Wyckoff method is a classical analytical approach developed by Richard Wyckoff in the early 20th century. It focuses on studying supply and demand, 
+                            and analyzing market cycles through four phases: Accumulation, Markup (uptrend), Distribution, 
+                            and Markdown (downtrend). It helps identify when large institutions enter and exit the market.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 17 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> How much money do I need to start trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            There's no specific amount, but it's recommended to start with capital you don't need (money you can afford to lose). For beginners, 
+                            you can start with $100-500 to learn and build experience. The ideal amount for serious trading starts from $1000 or more. 
+                            More important than the amount is risk management - don't risk more than 1-2% of capital in one trade. 
+                            Start with a demo account before using real money.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 18 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> Is trading profitable?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Trading can be very profitable, but it's not easy. Statistics say that 90% of new traders lose in the beginning. 
+                            Success requires: proper education, long practice, psychological discipline, and strict risk management. Successful traders achieve steady monthly profits, 
+                            but they spent years learning and developing. Don't expect quick wealth - trading is a profession that needs patience and commitment.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 19 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> How long does it take to learn trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Learning the basics takes a few weeks. To become a consistently profitable trader takes 6 months to 2 years of daily practice. 
+                            The duration depends on: time dedicated to learning, quality of education, practice on demo account, and ability to control emotions. 
+                            Trading is a continuous journey - even professionals continue learning and developing their strategies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 20 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is a demo account?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            A demo account is a trading account with virtual (fake) money provided by brokers for traders to practice [web:20]. 
+                            It works the same way as a real account, but without financial risk. Benefits: learn safely, test strategies, 
+                            understand the trading platform, and build confidence. It's recommended to train on demo for at least 2-3 months before real trading, 
+                            and achieve consistent profitability for two consecutive months before moving to a real account.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 21 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are the best times to trade?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Best trading times depend on the market [web:20]. In Forex, the best times are: 
+                            European session (8 AM - 5 PM GMT) with high liquidity, 
+                            and the overlap of European and American sessions (1 PM - 5 PM GMT) with highest trading volume. 
+                            Avoid quiet times like the Asian session (except for Japanese yen). For stocks, trading in the first hour and last hour of the session is active.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 22 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What's the difference between day trading and swing trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Day trading means opening and closing trades on the same day, without leaving positions open overnight [web:19]. 
+                            It requires continuous market monitoring and quick decision-making. Swing trading means holding positions for several days or weeks 
+                            to benefit from larger movements. Suitable for those with a job who can't monitor daily. Both need a clear strategy and risk management.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 23 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are major currency pairs?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Major pairs are the most traded pairs in Forex, and include the US dollar [web:17]. Most popular: 
+                            EUR/USD (Euro/Dollar), GBP/USD (British Pound/Dollar), USD/JPY (Dollar/Japanese Yen), 
+                            USD/CHF (Dollar/Swiss Franc), AUD/USD (Australian Dollar/Dollar), USD/CAD (Dollar/Canadian Dollar). 
+                            These pairs feature high liquidity and low spreads, making them suitable for beginners.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 24 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is spread?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Spread is the difference between the buy price (Ask) and sell price (Bid) for any financial asset [web:20]. 
+                            It's the trading cost taken by the broker. For example, if EUR/USD is at 1.1000/1.1002, 
+                            the spread is 2 pips. Major pairs have low spreads (1-3 pips), while exotic pairs have higher spreads. 
+                            Low spreads save costs and make it easier to profit.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 25 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is a pip in Forex?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            A pip is the smallest unit of measurement for price movement in Forex [web:17]. In most currency pairs, a pip is the fourth decimal place (0.0001). 
+                            For example, if EUR/USD moves from 1.1000 to 1.1050, it has moved 50 pips. In Japanese yen pairs, a pip is the second decimal place. 
+                            Calculating pip value depends on position size (lot). In a standard lot (100,000 units), each pip is worth approximately $10.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 26 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is lot size?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Lot size determines the quantity of units you're trading. Standard sizes: 
+                            Standard Lot = 100,000 units, 
+                            Mini Lot = 10,000 units, 
+                            Micro Lot = 1,000 units, 
+                            Nano Lot = 100 units. 
+                            Choosing the appropriate position size is very important for risk management. Beginners are advised to trade with micro lots to reduce risk while learning.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 27 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is volatility?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Volatility is a measure of how much price moves up and down during a time period. High volatility means large and rapid price movement, 
+                            providing greater profit opportunities but also higher risks. Low volatility means slow and narrow movement. 
+                            Important economic news, political events, and major market opening hours increase volatility. 
+                            Traders use indicators like ATR and Bollinger Bands to measure volatility.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 28 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is risk-reward ratio?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Risk-reward ratio compares potential profit to potential loss in a trade [web:19]. For example, 
+                            if Stop Loss = 20 pips and Take Profit = 60 pips, the ratio is 1:3 (risk 1 to gain 3). 
+                            A good ratio starts at 1:2 or better. Even with a 50% success rate, with a 1:2 ratio you'll make profit. 
+                            This concept is fundamental to building a profitable long-term strategy.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 29 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is automated trading?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Automated trading means using software or robots (Expert Advisors/Bots) to execute trades automatically based on predefined rules. 
+                            Advantage: removes emotion from trading and works 24/7. Disadvantage: needs proper programming and continuous monitoring, and may fail in unexpected market conditions. 
+                            Beginners are advised to learn manual trading first before thinking about automation. Don't trust robots that promise fantastic profits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 30 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> How do I choose a reliable broker?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Choosing a reliable broker is essential to protect your money [web:20]. Check: licensing from known regulatory bodies (FCA, CySEC, ASIC), 
+                            reputation and reviews from other traders, trading costs (spreads and commissions), trading platform quality, 
+                            execution speed, customer service, and deposit/withdrawal methods. Avoid unlicensed brokers or those who promise guaranteed profits. 
+                            Research and read reviews before depositing your money.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 31 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What is trading psychology?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Trading psychology studies how emotions affect trading decisions. Common emotions: fear (prevents you from entering good trades or makes you close early), 
+                            greed (pushes you to take big risks or not close with profit), revenge (nervous trading to compensate for a loss). 
+                            Controlling emotions is more important than technical knowledge. Solution: clear trading plan, strict rules, adherence to risk management, 
+                            and taking breaks after large losses or gains.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 32 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What's the difference between Islamic and regular accounts?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Islamic (Swap-Free) accounts don't charge interest on positions held overnight (Overnight Swap), 
+                            in accordance with Islamic Shariah. Regular accounts apply interest fees (Swap) on positions held for more than one day. 
+                            Some brokers offer Islamic accounts for free, while others may charge alternative administrative fees. 
+                            Check broker terms before opening an Islamic account.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 33 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> Can I trade from my mobile phone?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Yes! Most modern trading platforms provide mobile apps (iOS and Android). Most popular: MetaTrader 4/5, cTrader, TradingView. 
+                            Apps allow you to monitor markets, open and close trades, place orders, and follow your account from anywhere. 
+                            However, for deep analysis, computers are better due to larger screen size and advanced tools. 
+                            Mobile trading is suitable for quick monitoring and managing trades while on the go.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 34 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are cryptocurrencies and can they be traded?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Cryptocurrencies are digital encrypted currencies that work on blockchain technology. Most famous: Bitcoin (BTC), 
+                            Ethereum (ETH), Ripple (XRP). Yes, they can be traded like stocks and traditional currencies, either through specialized trading platforms or through Forex brokers. 
+                            Cryptocurrencies are very volatile, providing large profit opportunities but also high risks. 
+                            Make sure to understand the nature of cryptocurrency before investing in it.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 35 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-right: 0.5rem; color: inherit;"></i> What are the most important tips for beginner traders?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            1. Learn before you trade - don't enter the market without sufficient knowledge.<br>
+                            2. Start with a demo account and practice for at least 2-3 months.<br>
+                            3. Don't risk more than 1-2% of capital in one trade.<br>
+                            4. Always use Stop Loss - no exceptions.<br>
+                            5. Trade with the trend - "the trend is your friend".<br>
+                            6. Don't trade based on emotions or revenge against the market.<br>
+                            7. Choose a reliable and licensed broker.<br>
+                            8. Be patient - success in trading takes time and effort.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <div style="text-align: center; background-color: var(--light-gray); padding: 4rem 2rem; border-radius: var(--radius-xl);">
+                <h2 style="color: var(--dark-black); margin-bottom: 1rem;">
+                    <i class="fas fa-graduation-cap"></i> Ready to Get Started?
+                </h2>
+                <p style="color: var(--medium-gray); max-width: 600px; margin: 0 auto 2rem;">
+                    Register now in our educational courses and get continuous support from our professional team
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="courses-en.html" class="btn btn-primary">
+                        <i class="fas fa-book"></i> Browse Courses
+                    </a>
+                    <a href="contact-en.html" class="btn btn-dark">
+                        <i class="fas fa-phone"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="logo.png" alt="Elnshar Trading" class="footer-logo">
+                    <p>
+                        Elnshar Trading - Academy specialized in teaching trading and technical analysis. 
+                        We strive to provide the best training courses to achieve success in financial markets.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="courses-en.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                        <li><a href="blog-en.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Telegram Channels</h3>
+                    <ul>
+                        <li><a href="https://t.me/ElnsharTradingAcademy" target="_blank"><i class="fab fa-telegram"></i> General Channel</a></li>
+                        <li><a href="https://t.me/EduCationElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> Educational Channel</a></li>
+                        <li><a href="https://t.me/SsupportElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> Technical Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-phone"></i> +20 1025842747</p>
+                    <p><i class="fab fa-whatsapp"></i> +20 1025842747</p>
+                    <p><i class="fab fa-telegram"></i> @ApdelazizElnshar</p>
+                    
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="https://www.facebook.com/share/17XKMtHUwp/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/apdelazize_elnshar" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@apdelazizelnsharforex" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://t.me/ElnsharTradingAcademy" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 Elnshar Trading & AAA Hub. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

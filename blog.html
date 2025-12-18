@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة النشار تريدينج - أسئلة وأجوبة شاملة عن التداول والتحليل الفني والأسواق المالية">
+    <meta name="keywords" content="مدونة تداول, أسئلة فوركس, تعليم التداول, النشار تريدينج, FAQ">
+    <meta name="author" content="Elnshar Trading - Powered by AAA Hub">
+    
+    <title>المدونة - النشار تريدينج</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .faq-item {
+            background-color: var(--light-gray);
+            border-radius: var(--radius-lg);
+            margin-bottom: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .faq-item:hover {
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--light-gray);
+            transition: all var(--transition-fast);
+            font-weight: 600;
+            color: var(--dark-black);
+        }
+        
+        .faq-question:hover {
+            background-color: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .faq-question.active {
+            background-color: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .faq-question i {
+            transition: transform var(--transition-fast);
+            font-size: 1.2rem;
+        }
+        
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            color: var(--medium-gray);
+            line-height: 1.8;
+            background-color: var(--white);
+        }
+        
+        .faq-answer p {
+            padding: 1rem 0;
+        }
+    </style>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <img src="logo.png" alt="Elnshar Trading Logo">
+            </a>
+            
+            <ul class="navbar-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="courses.html">الدورات</a></li>
+                <li><a href="blog.html" class="active">المدونة</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="navbar-actions">
+                <button class="theme-toggle" aria-label="تبديل الوضع">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" aria-label="تغيير اللغة">EN</button>
+                <button class="mobile-menu-toggle" aria-label="القائمة">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" style="height: 60vh;">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-trading.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1>المدونة التعليمية</h1>
+            <p>أسئلة وأجوبة شاملة في عالم التداول والتحليل الفني</p>
+        </div>
+    </section>
+
+    <!-- ========== BLOG INTRO SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">الأسئلة الشائعة في التداول</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: var(--medium-gray); font-size: 1.1rem;">
+                في هذا القسم، نجيب على أكثر من 30 سؤال شائع في مجال التداول والتحليل الفني. 
+                اضغط على أي سؤال لقراءة الإجابة التفصيلية.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section class="about-section" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto;">
+                
+                <!-- Question 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو التداول في الأسواق المالية؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التداول هو عملية شراء وبيع الأدوات المالية مثل العملات، الأسهم، السلع، والعملات الرقمية بهدف تحقيق الربح من فروق الأسعار. 
+                            يتم التداول في أسواق مختلفة مثل الفوركس، البورصات، وأسواق العقود الآجلة. يعتمد النجاح في التداول على التحليل الصحيح، 
+                            إدارة المخاطر، والانضباط النفسي.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما الفرق بين التداول والاستثمار؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التداول يركز على تحقيق الأرباح من تحركات الأسعار القصيرة والمتوسطة المدى، بينما الاستثمار يهدف إلى بناء ثروة على المدى الطويل. 
+                            المتداول يفتح ويغلق صفقات بشكل متكرر (يومياً أو أسبوعياً)، بينما المستثمر يحتفظ بالأصول لسنوات. 
+                            التداول يتطلب متابعة يومية للسوق، أما الاستثمار فيحتاج إلى تحليل أساسي عميق واختيار شركات أو أصول قوية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> كيف أبدأ في تعلم التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            لبداية صحيحة في التداول، اتبع هذه الخطوات: أولاً، تعلم الأساسيات من خلال دورات تعليمية موثوقة (مثل كورسنا المجاني). 
+                            ثانياً، افتح حساب تجريبي (Demo) ومارس التداول بدون مخاطرة مالية. ثالثاً، تعلم التحليل الفني والأساسي. 
+                            رابعاً، طور استراتيجية تداول واضحة واختبرها. أخيراً، ابدأ بحساب حقيقي برأس مال صغير وطبق ما تعلمته بانضباط.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو سوق الفوركس (Forex)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الفوركس (Foreign Exchange) هو سوق تبادل العملات العالمية، وهو أكبر سوق مالي في العالم بحجم تداول يومي يتجاوز 6 تريليون دولار. 
+                            في هذا السوق، يتم تداول أزواج العملات مثل EUR/USD أو GBP/USD. السوق مفتوح 24 ساعة يومياً، 5 أيام في الأسبوع، 
+                            مما يوفر مرونة كبيرة للمتداولين. يمكن الربح من صعود وهبوط أسعار العملات.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو التحليل الفني؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التحليل الفني هو دراسة حركة الأسعار التاريخية والرسوم البيانية للتنبؤ بالحركة المستقبلية للسوق. 
+                            يعتمد على فكرة أن "التاريخ يعيد نفسه" وأن أنماط الأسعار تتكرر. يستخدم المتداولون أدوات مثل الشموع اليابانية، 
+                            المؤشرات الفنية (RSI, MACD, Moving Averages)، خطوط الدعم والمقاومة، والأنماط السعرية لاتخاذ قرارات التداول.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو التحليل الأساسي؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التحليل الأساسي يركز على دراسة العوامل الاقتصادية والسياسية التي تؤثر على أسعار الأصول. يشمل ذلك: 
+                            الأخبار الاقتصادية (مثل أسعار الفائدة، البطالة، التضخم)، القرارات السياسية، التقارير المالية للشركات، 
+                            والأحداث الجيوسياسية. المستثمرون طويلو المدى يعتمدون على التحليل الأساسي لاختيار الأصول القوية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي الرافعة المالية (Leverage)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الرافعة المالية هي أداة تسمح لك بالتداول بمبلغ أكبر من رأس المال المتاح في حسابك. على سبيل المثال، 
+                            رافعة 1:100 تعني أنك بـ 100$ يمكنك التحكم في صفقة بقيمة 10,000$. الرافعة تزيد من الأرباح المحتملة، 
+                            لكنها أيضاً تزيد من الخسائر. استخدامها يتطلب إدارة مخاطر صارمة. المبتدئون يُنصح لهم باستخدام رافعة منخفضة (1:10 أو 1:20).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي إدارة المخاطر في التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            إدارة المخاطر هي أهم عنصر للنجاح في التداول. تشمل: تحديد حجم الصفقة المناسب (لا تخاطر بأكثر من 1-2% من رأس المال في صفقة واحدة)، 
+                            استخدام أوامر Stop Loss لحماية رأس المال، تنويع الصفقات، عدم التداول بمشاعر، والالتزام بخطة تداول واضحة. 
+                            المتداول الناجح يحمي رأس ماله أولاً قبل التفكير في الأرباح.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي أوامر Stop Loss و Take Profit؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Stop Loss هو أمر لإغلاق الصفقة تلقائياً عند وصول السعر لمستوى خسارة محدد، لحماية رأس المال من الخسائر الكبيرة. 
+                            Take Profit هو أمر لإغلاق الصفقة تلقائياً عند تحقيق ربح معين. استخدام هذين الأمرين ضروري لكل متداول محترف، 
+                            لأنهما يزيلان العاطفة من قرار الخروج ويحميان الحساب من التقلبات المفاجئة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي الشموع اليابانية (Candlesticks)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الشموع اليابانية هي طريقة لعرض حركة الأسعار على الرسم البياني. كل شمعة تمثل فترة زمنية (دقيقة، ساعة، يوم) 
+                            وتعرض أربعة أسعار: الافتتاح، الإغلاق، الأعلى، والأدنى. الشمعة الخضراء (أو البيضاء) تعني أن السعر أغلق أعلى من الافتتاح (صعود)، 
+                            والشمعة الحمراء (أو السوداء) تعني أن السعر أغلق أقل من الافتتاح (هبوط). هناك أنماط شموع مهمة مثل Doji, Hammer, Engulfing.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو الدعم والمقاومة؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الدعم (Support) هو مستوى سعري يميل السعر للارتداد منه صعوداً، حيث يكون الطلب قوياً. 
+                            المقاومة (Resistance) هو مستوى سعري يميل السعر للارتداد منه هبوطاً، حيث يكون العرض قوياً. 
+                            هذه المستويات تتشكل بناءً على تاريخ الأسعار. كسر مستوى الدعم يعني احتمال استمرار الهبوط، 
+                            وكسر مستوى المقاومة يعني احتمال استمرار الصعود.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو الاتجاه (Trend) في التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الاتجاه هو الحركة العامة للسوق في اتجاه معين. هناك ثلاثة أنواع: الاتجاه الصاعد (Uptrend) حيث يحقق السعر قمم وقيعان أعلى، 
+                            الاتجاه الهابط (Downtrend) حيث يحقق السعر قمم وقيعان أدنى، والاتجاه العرضي (Sideways) حيث يتحرك السعر ضمن نطاق محدد. 
+                            القاعدة الذهبية: "الاتجاه صديقك" - تداول مع الاتجاه أكثر أماناً من محاولة التنبؤ بالانعكاسات.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي المؤشرات الفنية (Indicators)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            المؤشرات الفنية هي حسابات رياضية مبنية على بيانات الأسعار والحجم، تساعد في تحليل السوق. أشهرها: 
+                            المتوسطات المتحركة (Moving Averages) لتحديد الاتجاه، مؤشر القوة النسبية (RSI) لقياس ذروة الشراء/البيع، 
+                            MACD لقياس الزخم، Bollinger Bands لقياس التقلبات. المؤشرات أداة مساعدة وليست أداة قرار نهائي - يجب دمجها مع التحليل السعري.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو Smart Money Concepts (SMC)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            SMC هو منهج تحليلي حديث يركز على فهم تحركات المؤسسات الكبيرة (البنوك وصناديق التحوط) في السوق. 
+                            يعتمد على مفاهيم مثل: Order Blocks (مناطق تجميع الأوامر الكبيرة)، Fair Value Gaps (فجوات القيمة العادلة)، 
+                            Liquidity Zones (مناطق السيولة)، Break of Structure (كسر البنية). هذا المنهج يساعد في فهم أين يدخل "المال الذكي" للسوق.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو Inner Circle Trader (ICT)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            ICT هو منهج تداول متقدم طوره Michael J. Huddleston، يركز على فهم كيفية عمل صناع السوق والمؤسسات الكبيرة. 
+                            يشمل مفاهيم مثل: Optimal Trade Entry (نقاط الدخول المثالية)، Institutional Order Flow (تدفق الأوامر المؤسسية)، 
+                            Market Maker Models (نماذج صناع السوق)، Kill Zones (أوقات النشاط العالي). ICT يتطلب دراسة معمقة وممارسة طويلة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 16 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي طريقة Wyckoff؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            طريقة Wyckoff هي منهج تحليلي كلاسيكي طوره Richard Wyckoff في أوائل القرن العشرين. تركز على دراسة العرض والطلب، 
+                            وتحليل دورة السوق من خلال أربع مراحل: التجميع (Accumulation)، الترند الصاعد (Markup)، التوزيع (Distribution)، 
+                            والترند الهابط (Markdown). تساعد في تحديد متى تدخل المؤسسات الكبيرة وتخرج من السوق.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 17 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> كم أحتاج من المال لبدء التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            لا يوجد مبلغ محدد، لكن يُنصح بالبدء برأس مال لا تحتاجه (المال الذي يمكنك تحمل خسارته). للمبتدئين، 
+                            يمكن البدء بـ 100-500$ للتعلم وبناء الخبرة. المبلغ المثالي للتداول الجاد يبدأ من 1000$ فأكثر. 
+                            الأهم من المبلغ هو إدارة المخاطر - لا تخاطر بأكثر من 1-2% من رأس المال في صفقة واحدة. 
+                            ابدأ بحساب تجريبي (Demo) قبل استخدام أموال حقيقية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 18 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> هل التداول مربح؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التداول يمكن أن يكون مربحاً جداً، لكنه ليس سهلاً. الإحصائيات تقول أن 90% من المتداولين الجدد يخسرون في البداية. 
+                            النجاح يتطلب: تعليم صحيح، ممارسة طويلة، انضباط نفسي، وإدارة مخاطر صارمة. المتداولون الناجحون يحققون أرباحاً ثابتة شهرياً، 
+                            لكنهم قضوا سنوات في التعلم والتطوير. لا تتوقع الثراء السريع - التداول مهنة تحتاج لصبر والتزام.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 19 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> كم من الوقت يستغرق تعلم التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            تعلم الأساسيات يستغرق بضعة أسابيع. أما لتصبح متداولاً مربحاً باستمرار، فيحتاج الأمر من 6 أشهر إلى سنتين من الممارسة اليومية. 
+                            المدة تعتمد على: الوقت المخصص للتعلم، جودة التعليم، الممارسة على حساب تجريبي، والقدرة على التحكم في المشاعر. 
+                            التداول رحلة مستمرة - حتى المحترفون يستمرون في التعلم وتطوير استراتيجياتهم.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 20 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو الحساب التجريبي (Demo Account)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الحساب التجريبي هو حساب تداول بأموال افتراضية (وهمية) يوفره الوسطاء للمتداولين للتدريب. 
+                            يعمل بنفس طريقة الحساب الحقيقي، لكن بدون مخاطرة مالية. فوائده: التعلم بأمان، اختبار الاستراتيجيات، 
+                            فهم منصة التداول، وبناء الثقة. يُنصح بالتدريب على Demo لمدة 2-3 أشهر على الأقل قبل التداول الحقيقي، 
+                            وتحقيق ربحية ثابتة لمدة شهرين متتاليين قبل الانتقال للحساب الحقيقي.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 21 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي أفضل أوقات التداول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            أفضل أوقات التداول تعتمد على السوق. في الفوركس، أفضل الأوقات هي: 
+                            الجلسة الأوروبية (8 صباحاً - 5 مساءً بتوقيت GMT) حيث السيولة العالية، 
+                            وتداخل الجلسة الأوروبية مع الأمريكية (1 ظهراً - 5 مساءً GMT) حيث أعلى حجم تداول. 
+                            تجنب الأوقات الهادئة مثل الجلسة الآسيوية (ما عدا الين الياباني). للأسهم، التداول في أول ساعة وآخر ساعة من الجلسة يكون نشطاً.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 22 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما الفرق بين التداول اليومي والتداول المتأرجح؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التداول اليومي (Day Trading) يعني فتح وإغلاق صفقات في نفس اليوم، دون ترك صفقات مفتوحة بين الليل. 
+                            يتطلب متابعة مستمرة للسوق وسرعة في اتخاذ القرار. التداول المتأرجح (Swing Trading) يعني الاحتفاظ بالصفقات لعدة أيام أو أسابيع 
+                            للاستفادة من التحركات الكبيرة. مناسب لمن لديه وظيفة ولا يستطيع المتابعة اليومية. كلاهما يحتاج لاستراتيجية وإدارة مخاطر واضحة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 23 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي أزواج العملات الرئيسية (Major Pairs)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الأزواج الرئيسية هي الأزواج الأكثر تداولاً في الفوركس، وتشمل الدولار الأمريكي. أشهرها: 
+                            EUR/USD (اليورو/الدولار)، GBP/USD (الجنيه الإسترليني/الدولار)، USD/JPY (الدولار/الين الياباني)، 
+                            USD/CHF (الدولار/الفرنك السويسري)، AUD/USD (الدولار الأسترالي/الدولار)، USD/CAD (الدولار/الدولار الكندي). 
+                            هذه الأزواج تتميز بسيولة عالية وفروق أسعار منخفضة، مما يجعلها مناسبة للمبتدئين.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 24 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو السبريد (Spread)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            السبريد هو الفرق بين سعر الشراء (Ask) وسعر البيع (Bid) لأي أصل مالي. 
+                            هو تكلفة التداول التي يأخذها الوسيط. على سبيل المثال، إذا كان EUR/USD عند 1.1000/1.1002، 
+                            فالسبريد هو 2 نقطة (Pips). الأزواج الرئيسية لها سبريد منخفض (1-3 نقاط)، بينما الأزواج النادرة سبريدها أعلى. 
+                            السبريد المنخفض يوفر تكاليف ويسهل تحقيق الربح.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 25 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي النقطة (Pip) في الفوركس؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            النقطة (Pip) هي أصغر وحدة قياس لحركة السعر في الفوركس. في معظم أزواج العملات، النقطة هي الخانة العشرية الرابعة (0.0001). 
+                            على سبيل المثال، إذا تحرك EUR/USD من 1.1000 إلى 1.1050، يكون قد تحرك 50 نقطة. في أزواج الين الياباني، النقطة هي الخانة العشرية الثانية. 
+                            حساب قيمة النقطة يعتمد على حجم الصفقة (اللوت). في لوت قياسي (100,000 وحدة)، كل نقطة تساوي تقريباً 10$.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 26 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو حجم الصفقة (Lot Size)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            حجم الصفقة يحدد كمية الوحدات التي تتداولها. الأحجام القياسية: 
+                            اللوت القياسي (Standard Lot) = 100,000 وحدة، 
+                            المينـي لوت (Mini Lot) = 10,000 وحدة، 
+                            المايكرو لوت (Micro Lot) = 1,000 وحدة، 
+                            النانو لوت (Nano Lot) = 100 وحدة. 
+                            اختيار حجم الصفقة المناسب مهم جداً لإدارة المخاطر. المبتدئون يُنصح بالتداول بالمايكرو لوت لتقليل المخاطر أثناء التعلم.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 27 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو التقلب (Volatility)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التقلب هو مقياس لمدى تحرك السعر صعوداً وهبوطاً خلال فترة زمنية. التقلب العالي يعني حركة سعرية كبيرة وسريعة، 
+                            مما يوفر فرص ربح أكبر ولكن مخاطر أعلى أيضاً. التقلب المنخفض يعني حركة بطيئة وضيقة. 
+                            الأخبار الاقتصادية الهامة، الأحداث السياسية، وساعات افتتاح الأسواق الرئيسية تزيد من التقلب. 
+                            المتداولون يستخدمون مؤشرات مثل ATR و Bollinger Bands لقياس التقلب.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 28 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي نسبة المخاطرة للعائد (Risk Reward Ratio)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            نسبة المخاطرة للعائد تقارن بين الربح المحتمل والخسارة المحتملة في الصفقة. على سبيل المثال، 
+                            إذا كان Stop Loss = 20 نقطة و Take Profit = 60 نقطة، فالنسبة هي 1:3 (تخاطر بـ 1 لتربح 3). 
+                            النسبة الجيدة تبدأ من 1:2 أو أفضل. حتى لو كان معدل نجاحك 50%، بنسبة 1:2 ستحقق ربحاً. 
+                            هذا المفهوم أساسي لبناء استراتيجية مربحة على المدى الطويل.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 29 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو التداول الآلي (Automated Trading)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            التداول الآلي يعني استخدام برامج أو روبوتات (Expert Advisors/Bots) لتنفيذ صفقات تلقائياً بناءً على قواعد محددة مسبقاً. 
+                            الميزة: يزيل العاطفة من التداول ويعمل 24/7. العيب: يحتاج لبرمجة صحيحة ومراقبة مستمرة، وقد يفشل في ظروف السوق غير المتوقعة. 
+                            المبتدئون يُنصح لهم بتعلم التداول اليدوي أولاً قبل التفكير في الأتمتة. لا تثق بالروبوتات التي تعد بأرباح خيالية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 30 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> كيف أختار وسيط تداول موثوق؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            اختيار وسيط موثوق أساسي لحماية أموالك. تحقق من: الترخيص من جهات رقابية معروفة (FCA, CySEC, ASIC)، 
+                            السمعة والتقييمات من متداولين آخرين، تكاليف التداول (السبريد والعمولات)، جودة منصة التداول، 
+                            سرعة التنفيذ، خدمة العملاء، وطرق السحب والإيداع. تجنب الوسطاء غير المرخصين أو الذين يعدون بأرباح مضمونة. 
+                            ابحث واقرأ المراجعات قبل إيداع أموالك.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 31 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هو علم نفس التداول (Trading Psychology)؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            علم نفس التداول يدرس كيف تؤثر المشاعر على قرارات التداول. المشاعر الشائعة: الخوف (يمنعك من دخول صفقات جيدة أو يجعلك تغلق مبكراً)، 
+                            الطمع (يدفعك لأخذ مخاطر كبيرة أو عدم إغلاق بربح)، الانتقام (التداول بعصبية لتعويض خسارة). 
+                            السيطرة على المشاعر أهم من المعرفة الفنية. الحل: خطة تداول واضحة، قواعد صارمة، الالتزام بإدارة المخاطر، 
+                            وأخذ استراحات بعد خسائر أو أرباح كبيرة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 32 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما الفرق بين الحساب الإسلامي والحساب العادي؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            الحساب الإسلامي (Swap-Free Account) لا يفرض فوائد ربوية على الصفقات المفتوحة بين الليل (Overnight Swap)، 
+                            بما يتوافق مع الشريعة الإسلامية. الحساب العادي يطبق رسوم فائدة (Swap) على الصفقات المفتوحة لأكثر من يوم. 
+                            بعض الوسطاء يقدمون الحساب الإسلامي مجاناً، والبعض قد يفرض رسوم إدارية بديلة. 
+                            تحقق من شروط الوسيط قبل فتح حساب إسلامي.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 33 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> هل يمكنني التداول من الهاتف المحمول؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            نعم! معظم منصات التداول الحديثة توفر تطبيقات للهاتف المحمول (iOS وAndroid). أشهرها: MetaTrader 4/5، cTrader، TradingView. 
+                            التطبيقات تسمح لك بمراقبة الأسواق، فتح وإغلاق صفقات، وضع أوامر، ومتابعة حسابك من أي مكان. 
+                            لكن للتحليل المعمق، الكمبيوتر أفضل بسبب حجم الشاشة الكبير والأدوات المتقدمة. 
+                            التداول من الهاتف مناسب للمتابعة السريعة وإدارة الصفقات أثناء التنقل.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 34 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي العملات الرقمية وهل يمكن تداولها؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            العملات الرقمية (Cryptocurrencies) هي عملات رقمية مشفرة تعمل على تقنية البلوكتشين. أشهرها: Bitcoin (BTC)، 
+                            Ethereum (ETH)، Ripple (XRP). نعم، يمكن تداولها مثل الأسهم والعملات التقليدية، إما عبر منصات تداول متخصصة أو عبر وسطاء فوركس. 
+                            العملات الرقمية متقلبة جداً، مما يوفر فرص ربح كبيرة ولكن مخاطر عالية أيضاً. 
+                            تأكد من فهم طبيعة العملة الرقمية قبل الاستثمار فيها.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Question 35 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span><i class="fas fa-question-circle" style="margin-left: 0.5rem; color: inherit;"></i> ما هي أهم النصائح للمتداولين المبتدئين؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            1. تعلم قبل أن تتداول - لا تدخل السوق بدون معرفة كافية.<br>
+                            2. ابدأ بحساب تجريبي وتدرب لمدة 2-3 أشهر على الأقل.<br>
+                            3. لا تخاطر بأكثر من 1-2% من رأس المال في صفقة واحدة.<br>
+                            4. استخدم Stop Loss دائماً - لا استثناءات.<br>
+                            5. تداول مع الاتجاه - "الاتجاه صديقك".<br>
+                            6. لا تتداول بناءً على المشاعر أو الانتقام من السوق.<br>
+                            7. اختر وسيط موثوق ومرخص.<br>
+                            8. كن صبوراً - النجاح في التداول يحتاج لوقت وجهد.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <div style="text-align: center; background-color: var(--light-gray); padding: 4rem 2rem; border-radius: var(--radius-xl);">
+                <h2 style="color: var(--dark-black); margin-bottom: 1rem;">
+                    <i class="fas fa-graduation-cap"></i> هل أنت مستعد للبدء؟
+                </h2>
+                <p style="color: var(--medium-gray); max-width: 600px; margin: 0 auto 2rem;">
+                    سجل الآن في كورساتنا التعليمية واحصل على دعم مستمر من فريقنا المحترف
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="courses.html" class="btn btn-primary">
+                        <i class="fas fa-book"></i> تصفح الدورات
+                    </a>
+                    <a href="contact.html" class="btn btn-dark">
+                        <i class="fas fa-phone"></i> تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="logo.png" alt="Elnshar Trading" class="footer-logo">
+                    <p>
+                        النشار تريدينج - أكاديمية متخصصة في تعليم التداول والتحليل الفني. 
+                        نسعى لتقديم أفضل الدورات التدريبية لتحقيق النجاح في أسواق المال.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+                        <li><a href="courses.html"><i class="fas fa-chevron-left"></i> الدورات</a></li>
+                        <li><a href="blog.html"><i class="fas fa-chevron-left"></i> المدونة</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-left"></i> تواصل معنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>قنوات التليجرام</h3>
+                    <ul>
+                        <li><a href="https://t.me/ElnsharTradingAcademy" target="_blank"><i class="fab fa-telegram"></i> القناة العامة</a></li>
+                        <li><a href="https://t.me/EduCationElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> القناة التعليمية</a></li>
+                        <li><a href="https://t.me/SsupportElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> الدعم الفني</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <p><i class="fas fa-phone"></i> +20 1025842747</p>
+                    <p><i class="fab fa-whatsapp"></i> +20 1025842747</p>
+                    <p><i class="fab fa-telegram"></i> @ApdelazizElnshar</p>
+                    
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="https://www.facebook.com/share/17XKMtHUwp/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/apdelazize_elnshar" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@apdelazizelnsharforex" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://t.me/ElnsharTradingAcademy" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 Elnshar Trading & AAA Hub. جميع الحقوق محفوظة.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

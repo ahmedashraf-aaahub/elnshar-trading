@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Elnshar Trading - We're here to help you start your educational journey in trading">
+    <meta name="keywords" content="contact us, Elnshar Trading, technical support, trading inquiries">
+    <meta name="author" content="Elnshar Trading - Powered by AAA Hub">
+    
+    <title>Contact Us - Elnshar Trading</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .contact-info-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .contact-info-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .contact-info-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .contact-info-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-red);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-info-content h3 {
+            color: var(--dark-black);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .contact-info-content p {
+            color: var(--medium-gray);
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .contact-info-content a {
+            color: var(--primary-red);
+            text-decoration: none;
+            transition: all var(--transition-fast);
+        }
+        
+        .contact-info-content a:hover {
+            color: var(--dark-black);
+        }
+        
+        .contact-form-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark-black);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--radius-md);
+            font-family: 'Cairo', sans-serif;
+            font-size: 1rem;
+            transition: all var(--transition-fast);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+    </style>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index-en.html" class="navbar-logo">
+                <img src="logo.png" alt="Elnshar Trading Logo">
+            </a>
+            
+            <ul class="navbar-menu">
+                <li><a href="index-en.html">Home</a></li>
+                <li><a href="about-en.html">About Us</a></li>
+                <li><a href="courses-en.html">Courses</a></li>
+                <li><a href="blog-en.html">Blog</a></li>
+                <li><a href="contact-en.html" class="active">Contact</a></li>
+            </ul>
+            
+            <div class="navbar-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" aria-label="Change language">AR</button>
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" style="height: 60vh;">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-trading.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We're here to help you at every step of your educational journey</p>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">How Can We Help You?</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: var(--medium-gray); font-size: 1.1rem;">
+                Whether you want to inquire about courses, need technical support, or wish to register - our team is ready to help you
+            </p>
+            
+            <div class="contact-container">
+                <!-- Contact Info -->
+                <div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Call Us</h3>
+                                <p><a href="tel:+201025842747">+20 1025842747</a></p>
+                                <p style="margin-top: 0.5rem; font-size: 0.9rem;">Available Saturday - Thursday (10 AM - 8 PM)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>WhatsApp</h3>
+                                <p><a href="https://wa.me/201025842747" target="_blank">+20 1025842747</a></p>
+                                <p style="margin-top: 0.5rem; font-size: 0.9rem;">Instant response during working hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Telegram</h3>
+                                <p><a href="https://t.me/ApdelazizElnshar" target="_blank">@ApdelazizElnshar</a></p>
+                                <p style="margin-top: 0.5rem;">
+                                    <a href="https://t.me/ElnsharTradingAcademy" target="_blank">General Channel</a> | 
+                                    <a href="https://t.me/EduCationElnsharTrading" target="_blank">Educational Channel</a>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h3>Social Media</h3>
+                                <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                                    <a href="https://www.facebook.com/share/17XKMtHUwp/" target="_blank" 
+                                       style="width: 40px; height: 40px; background-color: var(--light-gray); 
+                                              border-radius: 50%; display: flex; align-items: center; 
+                                              justify-content: center; color: var(--dark-black);">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/apdelazize_elnshar" target="_blank"
+                                       style="width: 40px; height: 40px; background-color: var(--light-gray); 
+                                              border-radius: 50%; display: flex; align-items: center; 
+                                              justify-content: center; color: var(--dark-black);">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="https://www.tiktok.com/@apdelazizelnsharforex" target="_blank"
+                                       style="width: 40px; height: 40px; background-color: var(--light-gray); 
+                                              border-radius: 50%; display: flex; align-items: center; 
+                                              justify-content: center; color: var(--dark-black);">
+                                        <i class="fab fa-tiktok"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div>
+                    <div class="contact-form-card">
+                        <h3 style="color: var(--dark-black); margin-bottom: 1.5rem; font-size: 1.5rem;">
+                            <i class="fas fa-envelope" style="color: var(--primary-red); margin-right: 0.5rem;"></i>
+                            Send Us a Message
+                        </h3>
+                        
+                        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="example@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+20 1xxxxxxxxx">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Choose subject</option>
+                                    <option value="course-inquiry">Course Inquiry</option>
+                                    <option value="registration">Course Registration</option>
+                                    <option value="vip-signals">VIP Channel Subscription</option>
+                                    <option value="technical-support">Technical Support</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== QUICK LINKS SECTION ========== -->
+    <section class="about-section" style="background-color: var(--light-gray);">
+        <div class="container">
+            <h2 class="section-title">Quick Links</h2>
+            
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3 class="feature-title">Join Our General Channel</h3>
+                    <p class="feature-description">
+                        Daily analysis, free signals, and market news
+                    </p>
+                    <a href="https://t.me/ElnsharTradingAcademy" target="_blank" class="btn btn-dark" style="margin-top: 1rem;">
+                        <i class="fab fa-telegram"></i> Join Now
+                    </a>
+                </div>
+                
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="feature-title">Educational Channel</h3>
+                    <p class="feature-description">
+                        Free lessons, detailed explanations, and professional tips
+                    </p>
+                    <a href="https://t.me/EduCationElnsharTrading" target="_blank" class="btn btn-dark" style="margin-top: 1rem;">
+                        <i class="fab fa-telegram"></i> Follow Now
+                    </a>
+                </div>
+                
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">Technical Support</h3>
+                    <p class="feature-description">
+                        Instant help for our students anytime
+                    </p>
+                    <a href="https://t.me/SsupportElnsharTrading" target="_blank" class="btn btn-dark" style="margin-top: 1rem;">
+                        <i class="fab fa-telegram"></i> Contact Us
+                    </a>
+                </div>
+                
+                <div class="feature-card" style="text-align: center;">
+                    <div class="feature-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="feature-title">Direct WhatsApp</h3>
+                    <p class="feature-description">
+                        Direct contact with our team via WhatsApp
+                    </p>
+                    <a href="https://wa.me/201025842747" target="_blank" class="btn btn-primary" style="margin-top: 1rem; background-color: #25D366;">
+                        <i class="fab fa-whatsapp"></i> Contact Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background-color: var(--light-gray); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 1rem;">
+                    <h3 style="color: var(--dark-black); margin-bottom: 1rem;">
+                        <i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 0.5rem;"></i>
+                        What is the response time for messages?
+                    </h3>
+                    <p style="color: var(--medium-gray); margin: 0;">
+                        We respond to all messages within 24 hours maximum. During working hours (Saturday - Thursday, 10 AM - 8 PM), 
+                        we try to respond as quickly as possible, usually within a few hours [web:27][web:30].
+                    </p>
+                </div>
+                
+                <div style="background-color: var(--light-gray); padding: 2rem; border-radius: var(--radius-lg); margin-bottom: 1rem;">
+                    <h3 style="color: var(--dark-black); margin-bottom: 1rem;">
+                        <i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 0.5rem;"></i>
+                        Can I book a free consultation?
+                    </h3>
+                    <p style="color: var(--medium-gray); margin: 0;">
+                        Yes! We provide a free consultation for all those interested in registering for our courses. 
+                        Contact us via WhatsApp or fill out the form above and select "Course Inquiry" [web:30].
+                    </p>
+                </div>
+                
+                <div style="background-color: var(--light-gray); padding: 2rem; border-radius: var(--radius-lg);">
+                    <h3 style="color: var(--dark-black); margin-bottom: 1rem;">
+                        <i class="fas fa-question-circle" style="color: var(--primary-red); margin-right: 0.5rem;"></i>
+                        What is the best way for quick contact?
+                    </h3>
+                    <p style="color: var(--medium-gray); margin: 0;">
+                        For quick and direct contact, we recommend using WhatsApp (+20 1025842747) or Telegram (@ApdelazizElnshar). 
+                        Both provide faster responses than email [web:27].
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="logo.png" alt="Elnshar Trading" class="footer-logo">
+                    <p>
+                        Elnshar Trading - Academy specialized in teaching trading and technical analysis. 
+                        We strive to provide the best training courses to achieve success in financial markets.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index-en.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about-en.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="courses-en.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                        <li><a href="blog-en.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                        <li><a href="contact-en.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Telegram Channels</h3>
+                    <ul>
+                        <li><a href="https://t.me/ElnsharTradingAcademy" target="_blank"><i class="fab fa-telegram"></i> General Channel</a></li>
+                        <li><a href="https://t.me/EduCationElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> Educational Channel</a></li>
+                        <li><a href="https://t.me/SsupportElnsharTrading" target="_blank"><i class="fab fa-telegram"></i> Technical Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-phone"></i> +20 1025842747</p>
+                    <p><i class="fab fa-whatsapp"></i> +20 1025842747</p>
+                    <p><i class="fab fa-telegram"></i> @ApdelazizElnshar</p>
+                    
+                    <div class="social-links" style="margin-top: 1rem;">
+                        <a href="https://www.facebook.com/share/17XKMtHUwp/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/apdelazize_elnshar" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@apdelazizelnsharforex" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://t.me/ElnsharTradingAcademy" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 Elnshar Trading & AAA Hub. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
